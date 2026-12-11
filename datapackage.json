@@ -1,0 +1,73 @@
+{
+  "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "mmlu-pro-audit-2026",
+  "title": "MMLU-Pro Stratified Defect Audit (2026)",
+  "version": "1.0.0",
+  "created": "2026-12-10",
+  "description": "Stratified 200-item forensic audit and drop-in rekey/exclude overlay for TIGER-Lab/MMLU-Pro.",
+  "homepage": "https://simoneresearch.com/errata/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jonathan Simone",
+      "organization": "Simone Systems Research",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai_colophon.md",
+      "path": "AI_COLOPHON.md",
+      "mediatype": "text/markdown",
+      "bytes": 569,
+      "hash": "sha256:bd9d9c05fc26fc3b9385e31cea7d3374fa3f4ab0947889e84adc970e9fd8ccf7"
+    },
+    {
+      "name": "benign_exclusions.md",
+      "path": "BENIGN_EXCLUSIONS.md",
+      "mediatype": "text/markdown",
+      "bytes": 289,
+      "hash": "sha256:65bf053df71548a49b7554e79791a0cf88e64e7f32d1ef7732469e5808d358d5"
+    },
+    {
+      "name": "citation.cff",
+      "path": "CITATION.cff",
+      "mediatype": "text/yaml",
+      "bytes": 283,
+      "hash": "sha256:5c98c361ad53bc300f5842b896754a02979dfdad51fd8486a251ab2ff4708e68"
+    },
+    {
+      "name": "disputed.md",
+      "path": "DISPUTED.md",
+      "mediatype": "text/markdown",
+      "bytes": 428,
+      "hash": "sha256:f860dd4f50692d3cfc21d0097d73ee44293d57aea3f2ab94b431451b2562eac7"
+    },
+    {
+      "name": "errata_rows.jsonl",
+      "path": "errata_rows.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 88174,
+      "hash": "sha256:815952345f20bc696feacca5c91c0a51ba9cc12528156f2051160ff83cbb8197"
+    },
+    {
+      "name": "overlay_mmlu_pro.jsonl",
+      "path": "overlay_mmlu_pro.jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 12028,
+      "hash": "sha256:0a332cbd41ad6104b4d147b3286e07153f5541be6ba719ccde5fe2ff63180127"
+    },
+    {
+      "name": "summary.json",
+      "path": "summary.json",
+      "mediatype": "application/json",
+      "bytes": 374,
+      "hash": "sha256:7822ffcb39372cd6a0f435d87aebdee04d6296053111aac9a01b3821ea84d9f5"
+    }
+  ]
+}

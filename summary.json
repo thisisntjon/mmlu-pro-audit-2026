@@ -1,0 +1,16 @@
+{
+  "audit_id": "mmlu-pro-audit-2026",
+  "release_version": "1.0.0",
+  "verified_date": "2026-12-10",
+  "population_N": 12032,
+  "sample_n": 200,
+  "confirmed_defects_raw": 63,
+  "weighted_defect_rate_pct": 22.38,
+  "weighted_ci95_pct": [
+    16.31,
+    29.46
+  ],
+  "answer_key_invalidating_weighted_pct": 19.56,
+  "overlay_exclude_count": 51,
+  "overlay_rekey_count": 8
+}
