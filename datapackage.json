@@ -2,7 +2,7 @@
   "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "mmlu-pro-audit-2026",
   "title": "MMLU-Pro Stratified Defect Audit (2026)",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "created": "2026-12-10",
   "description": "Stratified 200-item forensic audit and drop-in rekey/exclude overlay for TIGER-Lab/MMLU-Pro.",
   "homepage": "https://simoneresearch.com/errata/",
@@ -21,10 +21,16 @@
   ],
   "resources": [
     {
+      "name": ".gitattributes",
+      "path": ".gitattributes",
+      "bytes": 19,
+      "hash": "sha256:d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
       "name": ".github/workflows/verify.yml",
       "path": ".github/workflows/verify.yml",
-      "bytes": 294,
-      "hash": "sha256:59b3980be526a353b810cf67e61f8aee608a596516540e70def27f7acd23720d"
+      "bytes": 567,
+      "hash": "sha256:41ddae41f1db0ee2f3b20a6a48fc816d04592df5b61de0c21659685d11d7a054"
     },
     {
       "name": "AI_COLOPHON.md",
@@ -43,6 +49,12 @@
       "path": "CITATION.cff",
       "bytes": 283,
       "hash": "sha256:5c98c361ad53bc300f5842b896754a02979dfdad51fd8486a251ab2ff4708e68"
+    },
+    {
+      "name": "COVERAGE.json",
+      "path": "COVERAGE.json",
+      "bytes": 3268,
+      "hash": "sha256:aa3ef73a01ecdc96025627d99e86a3ee7d2505835375d8309a50b44d3897d378"
     },
     {
       "name": "DISPUTED.md",
@@ -75,6 +87,18 @@
       "hash": "sha256:e26c302a4cd05af46b775318d89a158ed5772e851504a85c770b380295e188ec"
     },
     {
+      "name": "mmlu_pro_audit/apply_overlay.py",
+      "path": "mmlu_pro_audit/apply_overlay.py",
+      "bytes": 7236,
+      "hash": "sha256:699ddc4e3c2db4bcd0cffc3cd64855997915ed4833d23167b34d68e871476955"
+    },
+    {
+      "name": "mmlu_pro_audit/verify_computational.py",
+      "path": "mmlu_pro_audit/verify_computational.py",
+      "bytes": 35435,
+      "hash": "sha256:40cdc73a78eb9af7ac62d37f148667ccb9a67425880a706b6e19a1323eb53d9e"
+    },
+    {
       "name": "mmlu_pro_audit/verify_item.py",
       "path": "mmlu_pro_audit/verify_item.py",
       "bytes": 1696,
@@ -101,8 +125,8 @@
     {
       "name": "VERIFICATION.md",
       "path": "VERIFICATION.md",
-      "bytes": 1353,
-      "hash": "sha256:1d0e5da4f953c489d035befe490682d272d44bc7a746bbaecb7bebad4b95ad96"
+      "bytes": 3211,
+      "hash": "sha256:67abd1284d213787e9f7f858dd121781c19eabb6a0219a5f7af799f9dceae0cf"
     }
   ]
 }

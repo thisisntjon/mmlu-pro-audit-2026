@@ -1,4 +1,4 @@
-name: Verify Checksums
+name: Verify Checksums and Local Verifiers
 
 on:
   push:
@@ -10,9 +10,14 @@ permissions:
   contents: read
 
 jobs:
-  verify-sha256:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Verify SHA256SUMS.txt
         run: sha256sum -c SHA256SUMS.txt
+      - name: Run zero-dep MMLU-Pro verifiers
+        run: |
+          python3 -m mmlu_pro_audit.verify_item --qid 2953 --json
+          python3 -m mmlu_pro_audit.verify_computational --json
+          python3 -m mmlu_pro_audit.apply_overlay --self-test --json

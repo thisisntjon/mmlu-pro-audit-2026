@@ -19,3 +19,16 @@ The existing claim labels are inherited author records, not new validation.
 
 Code uses LICENSE-CODE.txt (MIT). Existing records retain LICENSE (CC-BY-4.0).
 No upstream endorsement, public release, or external adoption is implied.
+
+## v1.2.0 Local Verification Extension
+
+This v1.2.0 local candidate adds three zero-dependency usability and verification upgrades while keeping `errata_rows.jsonl`, `overlay_mmlu_pro.jsonl`, `summary.json`, and `mmlu_pro_audit/verify_item.py` byte-identical to `v1.1.0` (`23d35789`):
+
+1. **Independent computational formula verification (`25/63` rows):**
+   Run `python -m mmlu_pro_audit.verify_computational --json` (Python 3.11+ stdlib only, zero third-party packages). It independently re-derives the mathematical, physical, biochemical, thermodynamic EOS, economic, and SI dimensional claims for `25` of the `27` Python/SymPy-labelled errata rows without redistributing any MMLU-Pro question stems or options.
+   - The `2` remaining Python-labelled rows (`11478` wire-rope handbook tables/fatigue curve; `11909` truncated stem pressure unit + steam tables) plus the `36` literature/text rows (`38/63` total) are explicitly reported as `REQUIRES_DOMAIN_SOURCE_OR_CORPUS_INSPECTION`.
+   - Full upstream corpus replay against `TIGER-Lab/MMLU-Pro` (`test.parquet`) remains `NOT_VERIFIED` offline because the upstream benchmark dataset is not redistributed here. See `COVERAGE.json` for exact per-tier `qid` lists.
+2. **Drop-in overlay application (`63/63` rules):**
+   Run `python -m mmlu_pro_audit.apply_overlay --self-test --json` to verify 1-to-1 parity between `overlay_mmlu_pro.jsonl` (`8 rekey`, `51 exclude`, `4 flag_only`) and `errata_rows.jsonl`, or apply the overlay directly to a local MMLU-Pro JSONL stream with `--input <in.jsonl> --output <out.jsonl>`.
+3. **Cross-platform Windows/Linux LF checkout hygiene:**
+   Adds `.gitattributes` (`* text=auto eol=lf`) so default Windows `git clone` (`core.autocrlf=true`) and Linux checkouts produce byte-identical files passing `SHA256SUMS.txt` and `ssr-verify check --strict-canary` with `0` issues.

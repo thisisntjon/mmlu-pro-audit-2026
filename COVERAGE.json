@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "audit_id": "mmlu-pro-audit-2026",
+  "release_candidate_version": "1.2.0",
+  "published_errata_rows": 63,
+  "errata_rows_sha256": "815952345f20bc696feacca5c91c0a51ba9cc12528156f2051160ff83cbb8197",
+  "overlay_sha256": "0a332cbd41ad6104b4d147b3286e07153f5541be6ba719ccde5fe2ff63180127",
+  "verification_tiers": {
+    "record_presence_and_hash": {
+      "command": "python -m mmlu_pro_audit.verify_item --qid <QID> --json",
+      "count": 63,
+      "status": "PASS",
+      "scope": "Published errata record presence and exact errata_rows.jsonl SHA-256."
+    },
+    "overlay_rule_consistency_and_stream_apply": {
+      "command": "python -m mmlu_pro_audit.apply_overlay --self-test --json",
+      "count": 63,
+      "action_counts": {
+        "exclude": 51,
+        "flag_only": 4,
+        "rekey": 8
+      },
+      "status": "PASS",
+      "scope": "1-to-1 parity between overlay_mmlu_pro.jsonl and errata_rows.jsonl plus synthetic stream rekey/exclude/flag_only execution."
+    },
+    "independent_computational_formula_checks": {
+      "command": "python -m mmlu_pro_audit.verify_computational --json",
+      "count": 25,
+      "out_of_python_labelled": 27,
+      "status": "PASS",
+      "scope": "Zero-dependency Python 3.11+ stdlib numerical, symbolic-equivalent, thermodynamic EOS, dimensional, and biochemical verification of underlying assertions without redistributing MMLU-Pro stems or options.",
+      "qids": [
+        "698",
+        "2953",
+        "3243",
+        "3344",
+        "3671",
+        "4089",
+        "4091",
+        "4188",
+        "4220",
+        "4438",
+        "6969",
+        "7170",
+        "8300",
+        "9276",
+        "9353",
+        "9539",
+        "9573",
+        "9970",
+        "10050",
+        "10201",
+        "11461",
+        "11505",
+        "11515",
+        "11979",
+        "12222"
+      ]
+    },
+    "domain_source_or_corpus_inspection_only": {
+      "count": 38,
+      "breakdown": {
+        "handbook_table_or_stem_unit_python_labelled": [
+          "11478",
+          "11909"
+        ],
+        "primary_source_literature_or_deterministic_text": 36
+      },
+      "status": "REQUIRES_DOMAIN_SOURCE_OR_CORPUS_INSPECTION",
+      "scope": "Claims depending on external domain textbooks, legal/clinical/historical sources, handbook lookup tables, or verbatim upstream corpus text.",
+      "qids": [
+        "624",
+        "684",
+        "758",
+        "925",
+        "1275",
+        "1480",
+        "1543",
+        "1573",
+        "1785",
+        "1899",
+        "2055",
+        "2080",
+        "2087",
+        "2129",
+        "2582",
+        "2592",
+        "3191",
+        "3199",
+        "4194",
+        "4800",
+        "5155",
+        "5363",
+        "6093",
+        "6197",
+        "6354",
+        "6361",
+        "7171",
+        "7317",
+        "7422",
+        "8213",
+        "8876",
+        "10369",
+        "10895",
+        "11092",
+        "11164",
+        "11229",
+        "11478",
+        "11909"
+      ]
+    },
+    "upstream_corpus_snapshot_replay": {
+      "count": 0,
+      "status": "NOT_VERIFIED",
+      "scope": "TIGER-Lab/MMLU-Pro test.parquet is not redistributed in this bundle; verbatim stem/option replay requires an external Hugging Face dataset snapshot."
+    }
+  }
+}
