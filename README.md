@@ -1,4 +1,4 @@
-# MMLU-Pro Audit (2026) — Release v1.0.0
+# MMLU-Pro Audit (2026) — Candidate v1.1.0
 
 Stratified probability audit and non-destructive evaluation overlay for `TIGER-Lab/MMLU-Pro` (`N = 12,032`, `n = 200`), part of the [Open Empirical Errata Ledger](https://simoneresearch.com/errata/mmlu-pro/).
 
@@ -20,3 +20,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## License & Citation
 Licensed under **CC-BY-4.0**. See `CITATION.cff`, `AI_COLOPHON.md`, and [simoneresearch.com/errata/mmlu-pro/](https://simoneresearch.com/errata/mmlu-pro/).
+
+## Published command source
+
+See [VERIFICATION.md](VERIFICATION.md) for the zero-dependency record inspector and its scientific coverage limits. All public release actions remain pending.

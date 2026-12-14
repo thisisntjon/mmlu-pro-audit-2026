@@ -1,6 +1,6 @@
 {
   "audit_id": "mmlu-pro-audit-2026",
-  "release_version": "1.0.0",
+  "release_version": "1.1.0",
   "verified_date": "2026-12-10",
   "population_N": 12032,
   "sample_n": 200,
