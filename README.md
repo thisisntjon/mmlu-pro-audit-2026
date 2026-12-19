@@ -11,6 +11,8 @@ Stratified probability audit and non-destructive evaluation overlay for `TIGER-L
 ## Scope & Limits
 Population defect rate is a design-weighted estimate from `n = 200` stratified items, not a full 12,032-item census. Author-reviewed; no upstream benchmark maintainer endorsement is claimed. Every row is open to public dispute via `DISPUTED.md`.
 
+**Panel-size note:** Across the full 12,032-item corpus, the 580 zero-match corpus items comprise 577 at `0/6` and 3 at `0/5` among 24/12,032 corpus items with 5 panel records; all 200 sampled items have 6 panel records, so the `16/18` sample count is unchanged.
+
 ## Verify Locally
 ```bash
 git clone https://github.com/thisisntjon/ssr-verify
