@@ -2,7 +2,7 @@
   "profile": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "mmlu-pro-audit-2026",
   "title": "MMLU-Pro Stratified Defect Audit (2026)",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "created": "2026-12-10",
   "description": "Stratified 200-item forensic audit and drop-in rekey/exclude overlay for TIGER-Lab/MMLU-Pro.",
   "homepage": "https://simoneresearch.com/errata/",
@@ -35,8 +35,8 @@
     {
       "name": "AI_COLOPHON.md",
       "path": "AI_COLOPHON.md",
-      "bytes": 569,
-      "hash": "sha256:bd9d9c05fc26fc3b9385e31cea7d3374fa3f4ab0947889e84adc970e9fd8ccf7"
+      "bytes": 713,
+      "hash": "sha256:231ba3768bef3b9ebc6bdc8586d54c8223bf26d1362a36782d47e64b990a0a02"
     },
     {
       "name": "BENIGN_EXCLUSIONS.md",
@@ -48,7 +48,7 @@
       "name": "CITATION.cff",
       "path": "CITATION.cff",
       "bytes": 283,
-      "hash": "sha256:5c98c361ad53bc300f5842b896754a02979dfdad51fd8486a251ab2ff4708e68"
+      "hash": "sha256:38b0a0d9bec90606fbbf09bd754fac9f1f1b61b2fbfdb81b5138f3400b188436"
     },
     {
       "name": "COVERAGE.json",
@@ -113,8 +113,8 @@
     {
       "name": "README.md",
       "path": "README.md",
-      "bytes": 1420,
-      "hash": "sha256:af01ea3578b983cbe001902b5fbcc4750f4e9e4f5e7e63358eecf05a5abf50ed"
+      "bytes": 1684,
+      "hash": "sha256:d3a7536fab3c2e8748f6988058ceb1155bbbc5052301ec21fc5e987b4b28705b"
     },
     {
       "name": "summary.json",

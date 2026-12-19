@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "MMLU-Pro Stratified Defect Audit (2026)"
-version: "1.0.0"
-date-released: "2026-12-10"
+version: "1.2.1"
+date-released: "2026-12-19"
 license: "CC-BY-4.0"
 url: "https://simoneresearch.com/errata/"
 authors:
